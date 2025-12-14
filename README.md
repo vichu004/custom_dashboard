@@ -12,7 +12,7 @@ A modern, responsive, and customizable dashboard builder application.
 Since the environment did not have Node.js installed, the dependencies have not been installed yet.
 
 1. **Install Node.js**: Download and install from [nodejs.org](https://nodejs.org/).
-2. **Open Terminal**: Navigate to this project directory: `d:\Vishnu Project`.
+2. **Open Terminal**: Navigate to this project directory: `<your_project_folder>`.
 3. **Install Dependencies**:
    ```bash
    npm install
@@ -42,3 +42,4 @@ Since the environment did not have Node.js installed, the dependencies have not 
 - **Visualization**: Recharts
 - **Grid Layout**: React Grid Layout
 - **Icons**: Lucide React
+
